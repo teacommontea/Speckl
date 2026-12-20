@@ -10,6 +10,32 @@
 
 ### Speckl currently supports the detection of a variety of codecs, upscaling methods, upsampled and filled bit depths*, and other audio processing techniques. These capabilities allow users to identify and classify a wide range of audio formats and transformations. At this time, Speckl does not support general-purpose detection of AI-generated or synthetically generated audio.
 
+### So, what is Speckl for?
+
+Alexander Kojevnikov released Spek as a tool for visualizing the spectral content of audio files on 10 May 2010. This creation brought forth a major convenience breakthrough for audio analysis, allowing users to quickly inspect the frequency components and overall structure of audio signals. However, even back then, Spek primarily served as a product for professionals who'd already understood the intricacies of audio processing and spectral analysis. Its utility for casual users or those without specialized knowledge was limited, leaving a gap for more accessible yet powerful audio analysis tools.
+
+Speckl is here to build upon what Alexander initiated with Spek. Our app will have a very similar focus on audio analysis, but with enhanced accessibility, broader detection capabilities, and a user-friendly interface that caters to both casual users and professionals. By combining the foundational principles of spectral visualization with advanced classification models and analytical tools, Speckl aims to make high-quality audio analysis more approachable and actionable for a wider audience.
+
+## Accessibility and interpretation
+
+In order to understand the unfamiliar, one must first have a foundation from which to interpret it. This presents an interesting challenge: how much meaningful information would the average consumer derive from a finding such as "Opus encoded at 128 kbps with CBR"? Without a foundational understanding of audio encoding principles, the information Speckl aims to reveal may remain just as opaque as it was before analysis.
+
+To address this, Speckl provides simplified ternary indicators alongside its more comprehensive analytical findings.
+
+We aim to make advanced audio analysis accessible without compromising the availability of detailed technical information. Users can choose between simplified indicators for quick assessments and comprehensive analytical metrics for more nuanced examination of an audio signal's characteristics and processing history.
+
+Simplified indicators are intentionally coarser representations of the underlying analytical findings. In reducing complex, probabilistic information to readily interpretable classifications, some granularity and contextual information are necessarily lost. Consequently, these indicators may not fully reflect the uncertainties or nuanced relationships present within the underlying detection outputs.
+
+Speckl provides three possible indicator states:
+
+- **Detected:** The available analytical evidence supports the presence of the specified audio characteristic or processing technique.
+- **Not detected:** The available analytical evidence does not sufficiently support the presence of the specified characteristic or processing technique.
+- **Inconclusive:** The available analytical evidence is insufficient or ambiguous, preventing a sufficiently reliable determination in either direction.
+
+This approach allows users to benefit from Speckl's analytical capabilities without requiring specialist knowledge of audio encoding, digital signal processing, or statistical classification.
+
+Simplified indicators are intended to facilitate interpretation rather than replace detailed analytical findings. Users requiring greater precision, context, or control over classification decisions may access the underlying metrics and adjust the applicable decision thresholds according to their requirements.
+
 Speckl is designed for consumers and professionals alike, providing an accessible yet powerful toolkit for analysing and classifying audio with high accuracy and reliability. Speckl can be used to pre-sort training datasets, assess the integrity of audio collections, or examine the characteristics and processing history of audio files before further use.
 
 Speckl can also assist in organising personal audio collections, though we recommend independently verifying detection results before making consequential or irreversible decisions. Classification errors may occur in either direction, with genuinely lossless audio occasionally being classified as lossy and previously processed audio occasionally going undetected. The frequency and distribution of these errors vary by detection model, audio characteristics, and decision threshold. Users may adjust the decision threshold to balance sensitivity and specificity according to their individual requirements and tolerance for misclassification.
