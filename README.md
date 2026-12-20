@@ -202,3 +202,94 @@ DETECTION RESULTS MAY CONTAIN INACCURACIES, INCLUDING FALSE POSITIVES, FALSE NEG
 USERS ARE ADVISED TO EXERCISE INDEPENDENT JUDGEMENT AND EMPLOY ADDITIONAL VERIFICATION METHODS BEFORE TAKING ACTION BASED ON ANY DETECTION OUTPUT, PARTICULARLY WHERE SUCH ACTION MAY RESULT IN THE PERMANENT LOSS OR MODIFICATION OF AUDIO CONTENT.
 
 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, SPECKL SHALL NOT BE LIABLE FOR ANY LOSS, DAMAGE, DELETION, ALTERATION, CORRUPTION, OR OTHER MODIFICATION OF AUDIO CONTENT ARISING FROM OR IN CONNECTION WITH A USER'S RELIANCE ON DETECTION OUTPUTS, WHETHER ACCURATE OR OTHERWISE. ANY ACTION TAKEN ON THE BASIS OF SUCH OUTPUTS IS UNDERTAKEN AT THE USER'S OWN DISCRETION AND RISK.
+
+## Legal Acknowledgements and Disclaimers
+
+Speckl's use of the Fraunhofer IIS mp3enc encoder is confined to internal research, computational analysis, characterisation of encoding artefacts, and model development. Such activities do not involve the redistribution of the encoder, its proprietary implementation, or the underlying encoded training corpus.
+
+The copy of mp3enc utilised in the development of Speckl is a legitimately acquired, fully activated commercial release, distinct from the demonstration version and not activated through unauthorised third-party registration codes.
+
+Accordingly, the evaluation-only restrictions expressly applicable to the demonstration version are not presumed to govern the commercial release. The maintainers acknowledge that the original commercial licensing terms are not presently available for independent verification.
+
+Upon receipt of a substantiated request from an authorised representative of Fraunhofer IIS, the maintainers may, at their discretion, discontinue use of mp3enc, remove associated functionality from the codebase, or exclude its outputs from subsequent model development.
+
+Any such voluntary action shall not, in itself, constitute an admission of wrongdoing, liability, infringement, or contractual non-compliance by Speckl or its contributors.
+
+The maintainers expressly reserve all applicable statutory rights to observe, study, test, and analyse the functionality and observable outputs of lawfully acquired software, including those afforded under §§ 69d(3) and 69g(2) of the German Copyright Act (Urheberrechtsgesetz).
+
+These rights may be exercised for the purposes of independent implementation, encoding and decoding research, characterisation of compression-induced artefacts, and continued analytical and model development activities, to the extent permitted by applicable law.
+
+A verbatim copy of the mp3enc demonstration version End-User License Agreement is reproduced below for historical and informational reference. Its inclusion does not constitute an acknowledgement that its provisions govern the commercial release utilised in the development of Speckl.
+
+A verbatim copy of the mp3enc DEMO VERSION license is included below for reference as no known authentic source of the activated version license text is readily available elsewhere:
+```text
+FRAUNHOFER IIS
+ELECTRONIC END USER LICENSE AGREEMENT
+FOR MP3ENC COMMAND LINE MP3 TOOLS (DEMOVERSION)
+
+IMPORTANT-READ CAREFULLY:
+
+IF THE COPY OF THE SOFTWARE YOU RECEIVED WAS ACCOMPANIED BY A PRINTED OR OTHER FORM OF "HARD-COPY" END-USER LICENSE AGREEMENT WHOSE TERMS VARY FROM THIS AGREEMENT, THEN THE HARD-COPY END-USER LICENSE AGREEMENT GOVERNS YOUR USE OF THE SOFTWARE.
+
+Any third-party software that is provided with the Software with such third-party's license agreement (in either electronic or printed form) is included for use at your option. If you choose to use such software, then such use shall be governed by such third-party's license and not by this Agreement.
+
+This Fraunhofer IIS End-User License Agreement ("Agreement") is an agreement between you (either an individual or a single entity) and Fraunhofer IIS for the Fraunhofer IIS software product(s) identified above which may include associated media, printed materials, and "online" or electronic documentation ("SOFTWARE"). The term "SOFTWARE" also shall include any upgrades, modified versions or updates of the SOFTWARE licensed to you by Fraunhofer IIS. By installing, copying, or otherwise using the SOFTWARE, you agree to be bound by the terms of this Agreement. If you do not agree to the terms of this Agreement, do not install or use the SOFTWARE.
+
+The SOFTWARE is protected by copyright laws and international copyright treaties, as well as other intellectual property laws and treaties. The SOFTWARE is licensed, not sold.
+
+Upon your acceptance of this Agreement, Fraunhofer IIS grants to you a nonexclusive license to use the SOFTWARE, provided that you agree to the following:
+
+I. GRANT OF LICENSE.
+
+(1) Installation and Use.
+You may install and use the SOFTWARE free of charge, provided however, such use being solely for purposes of testing and evaluating the SOFTWARE. You must acquire a commercial release of the SOFTWARE in order to use it for any other purpose.
+
+(2) Limitations.
+The license and right for the use of this SOFTWARE does not include the right to create, generate, encode or otherwise modify data or bit streams:
+
+(a) to be used, sold, published, distributed, disposed of or otherwise marketed via pre-recorded media, such as but not limited to CD-ROM, magnetic tapes, memory cards and the like;
+
+(b) to be used, sold, reproduced, published, distributed, disposed of or otherwise marketed via any kind of network, if a user will have to pay a monetary or equivalent compensation for the access, copying etc. of such data or bit stream;
+
+(c) for the purpose of broadcast and/or radio and/or multicast service transmission such as but not limited to "Internet Radio" and the like.
+
+(3) Backup Copies.
+You may also make one copy of the SOFTWARE itself for backup purposes, provided that all proprietary notices are reproduced on such backup copy.
+
+II. DESCRIPTION OF OTHER RIGHTS AND LIMITATIONS.
+
+(1) Maintenance of Copyright Notices.
+You are not entitled to remove or alter any copyright notices on all copies of the SOFTWARE.
+
+(2) Distribution.
+You may not distribute copies of the SOFTWARE to third parties.
+
+(3) Rental.
+You may not rent, lease or lend the SOFTWARE.
+
+(4) Public Evaluation
+You may not use the SOFTWARE for means of public evaluation or written commentary without prior written consent of Fraunhofer IIS.
+
+III. TERMINATION.
+
+The term of this Agreement will be 30 (thirty) years. Without prejudice to any other rights, Fraunhofer IIS may terminate this Agreement if you fail to comply with the terms and conditions of this Agreement. In such events, you must destroy all copies of the SOFTWARE.
+
+IV. COPYRIGHT.
+
+All title, including but not limited to copyrights, in and to the SOFTWARE and any copies thereof are owned by Fraunhofer IIS and/or its suppliers. All title and intellectual property rights in and to the content which may be accessed through use of the SOFTWARE is the property of the respective content owner and may be protected by applicable copyright or other intellectual property laws and treaties. This Agreement grants you no rights to use such content. All rights not expressly granted are reserved by Fraunhofer IIS.
+
+V. WARRANTY.
+
+(1) Fraunhofer IIS guarantees the use of generally accepted rules of technology as well as scientific care, but not actual attainment of the research and development goal.
+
+(2) Fraunhofer IIS is entitled to remedy defects that may occur. Should such remedy be to no avail, the client has the option of either demanding a reduction in the fee or the cancellation of the Agreement. Further rights of warranty are precluded hereby.
+
+(3) Warranty is limited to six months from the date of delivery of the SOFTWARE. This also applies to warranty claims that are not subject to the statutory warranty periods.
+
+VI. LIABILITY.
+
+The liability of Fraunhofer IIS and its legal representatives and those employed in fulfillment of the contract, arising from breaches of contract or tort is limited to cases of intent, gross negligence, lack of warranted quality (characteristics) and violation of a responsibility, which would jeopardize the contractual objectives.
+
+VII. GOVERNING LAW.
+
+This Agreement is governed by the laws of Germany.
